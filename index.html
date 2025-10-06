@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Diri</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    h1 {
+      text-align: center;
+      color: #2575fc;
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    .profile {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .profile img {
+      width: 200px;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 4px solid #2575fc;
+      transition: transform 0.3s ease;
+    }
+
+    .profile img:hover {
+      transform: scale(1.05);
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 1.05rem;
+    }
+
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #eee;
+    }
+
+    td:first-child {
+      font-weight: bold;
+      color: #6a11cb;
+      width: 35%;
+    }
+
+    .footer {
+      margin-top: 25px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* Tombol Instagram */
+    .btn-instagram {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      background: linear-gradient(45deg, #feda75, #d62976, #962fbf, #4f5bd5);
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-instagram:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Teks berjalan dengan CSS */
+    .marquee {
+      overflow: hidden;
+      position: relative;
+      background: #2575fc;
+      color: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    .marquee span {
+      display: inline-block;
+      white-space: nowrap;
+      animation: scrollText 12s linear infinite;
+    }
+
+    @keyframes scrollText {
+      from { transform: translateX(100%); }
+      to { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Text berjalan modern -->
+  <div class="marquee">
+    <span>🌟 Selamat Datang di Halaman Biodata Diri Saya 🌟</span>
+  </div>
+
+  <div class="container">
+    <h1>BIODATA DIRI</h1>
+    <div class="profile">
+      <img src="foto.jpg" alt="Foto Profil">
+      <table>
+        <tr>
+          <td>Nama</td>
+          <td>: Muhammad Raditya</td>
+        </tr>
+        <tr>
+          <td>Tempat, Tanggal Lahir</td>
+          <td>: Pekanbaru, 10 Desember 2008</td>
+        </tr>
+        <tr>
+          <td>Alamat</td>
+          <td>: Jl. Tengku Bey, Pekanbaru</td>
+        </tr>
+        <tr>
+          <td>Jenis Kelamin</td>
+          <td>: Laki-laki</td>
+        </tr>
+        <tr>
+          <td>Agama</td>
+          <td>: Islam</td>
+        </tr>
+        <tr>
+          <td>Hobi</td>
+          <td>: Menonton, Bermain Basket</td>
+        </tr>
+        <tr>
+          <td>Cita-cita</td>
+          <td>: Pemain E-sport</td>
+        </tr>
+        <!-- Instagram pakai tombol -->
+        <tr>
+          <td>Instagram</td>
+          <td>
+            <a href="https://www.instagram.com/dituserdough?igsh=MWozbTRvejYzM3dlaQ==" target="_blank" class="btn-instagram">
+              Ikuti @dituserdough
+            </a>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="footer">
+      &copy; 2025 | Dibuat dengan oleh M. Raditya
+    </div>
+  </div>
+</body>
+</html>
